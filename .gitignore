@@ -1,0 +1,21 @@
+node_modules/*
+dist/
+.env
+.vscode/
+.DS_Store
+node_modules
+dist
+dist-ssr
+*.local
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+chroma/
